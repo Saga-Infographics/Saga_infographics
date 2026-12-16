@@ -50,8 +50,19 @@ const posts = Object.entries(files)
 
 export const listPosts = (): PostMeta[] => posts.map((p) => p.meta);
 
+// Posts sharing the most tags; ties go to the newest.
+function related({ slug, tags }: PostMeta): PostMeta[] {
+  return posts
+    .filter((p) => p.meta.slug !== slug)
+    .map((p) => ({ meta: p.meta, score: p.meta.tags.filter((t) => tags.includes(t)).length }))
+    .filter((p) => p.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 3)
+    .map((p) => p.meta);
+}
+
 export function getPost(slug: string) {
   const post = posts.find((p) => p.meta.slug === slug);
   if (!post) return null;
-  return { meta: post.meta, html: marked.parse(post.body, { async: false }) as string };
+  return { meta: post.meta, related: related(post.meta), html: marked.parse(post.body, { async: false }) as string };
 }

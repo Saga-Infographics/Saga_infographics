@@ -1,9 +1,21 @@
 <script lang="ts">
   import { ArrowLeft, ArrowUpRight } from '@lucide/svelte';
+  import { afterNavigate } from '$app/navigation';
   import { ui } from '#lib/stores/ui.svelte';
 
   let { data } = $props();
   const meta = $derived(data.meta);
+
+  // If the reader came from the list, go back in history so scroll and search are restored.
+  let fromList = false;
+  afterNavigate(({ from, type }) => {
+    if (type !== 'popstate') fromList = from?.url.pathname === '/blog';
+  });
+  function backToList(e: MouseEvent) {
+    if (!fromList || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    history.back();
+  }
 
   const fmt = (d: string) =>
     new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', {
@@ -53,6 +65,7 @@
   <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
     <a
       href="/blog"
+      onclick={backToList}
       class="inline-flex items-center gap-1.5 text-xs font-bold text-neutral-600 hover:text-ink mb-8"
     >
       <ArrowLeft class="w-4 h-4" /> All posts
@@ -69,6 +82,24 @@
     <div class="prose-saga mt-8">
       {@html data.html}
     </div>
+
+    {#if data.related.length}
+      <nav class="mt-12" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="text-xl font-extrabold text-ink">Related posts</h2>
+        <ul class="mt-4 space-y-3">
+          {#each data.related as post (post.slug)}
+            <li>
+              <a
+                href={`/blog/${post.slug}`}
+                class="block bg-white rounded-2xl border border-neutral-200/90 p-5 text-sm font-bold text-ink hover:border-saga/40 transition-colors"
+              >
+                {post.title}
+              </a>
+            </li>
+          {/each}
+        </ul>
+      </nav>
+    {/if}
 
     <div class="mt-12 bg-ink text-white p-8 rounded-[28px] text-center">
       <h2 class="text-xl sm:text-2xl font-extrabold">Want this done for you?</h2>

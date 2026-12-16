@@ -6,7 +6,7 @@ updated: 2026-12-16
 tags: YouTube Shorts, YouTube Studio, remix, AI video, creator rights, short-form video
 ---
 
-To turn off remixing for one YouTube Short, open it in YouTube Studio, go to Show more, find the Shorts remixing setting, choose the option that turns remixing off, and save. Shorts are opted in to remixing by default. Since March 2026, YouTube has also added AI remix tools, and sources say opting out of those works differently, so check both settings on each Short. We could not open Google's help page while writing this, so the menu steps below come from search excerpts. Confirm the labels in your own Studio.
+To turn off (disable) remixing for one YouTube Short, open it in YouTube Studio, go to Show more, find the Shorts remixing setting, choose the option that turns remixing off, and save. Shorts are opted in to remixing by default. Since March 2026, YouTube has also added AI remix tools, and sources say opting out of those works differently, so check both settings on each Short. We could not open Google's help page while writing this, so the menu steps below come from search excerpts. Confirm the labels in your own Studio.
 
 ## What is on by default
 
@@ -39,7 +39,7 @@ The trade-off matters. Several outlets report that opting out of the AI tools al
 
 ## How do you turn off remix on YouTube Shorts?
 
-Open the Short in YouTube Studio, choose Show more, find Shorts remixing, choose the option that turns remixing off, then click Save. Audio remixing is a separate setting, and only YouTube Studio Content Manager partners can opt out of it.
+To disable remixing, open the Short in YouTube Studio, choose Show more, find Shorts remixing, choose the option that turns remixing off, then click Save. Audio remixing is a separate setting, and only YouTube Studio Content Manager partners can opt out of it.
 
 ## What the sources do not settle
 

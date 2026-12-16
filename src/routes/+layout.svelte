@@ -1,7 +1,6 @@
 <script lang="ts">
   import '../app.css';
   import { page } from '$app/state';
-  import { afterNavigate } from '$app/navigation';
   import Navbar from '#lib/components/Navbar.svelte';
   import Footer from '#lib/components/Footer.svelte';
   import BookMeetingModal from '#lib/components/BookMeetingModal.svelte';
@@ -50,12 +49,6 @@
     ]
   };
   const orgJsonLd = `<script type="application/ld+json">${JSON.stringify(orgSchema).replace(/</g, '\\u003c')}<\/script>`;
-
-  afterNavigate(({ to, type }) => {
-    // Skip when the browser is only jumping to a hash on the same page.
-    if (type === 'link' && to?.url.hash) return;
-    if (typeof window !== 'undefined') window.scrollTo(0, 0);
-  });
 </script>
 
 <svelte:head>

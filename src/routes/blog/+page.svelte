@@ -1,6 +1,21 @@
 <script lang="ts">
   let { data } = $props();
 
+  let query = $state('');
+  // Keeps the search text when the reader comes back with the Back button.
+  export const snapshot = {
+    capture: () => query,
+    restore: (value: string) => (query = value)
+  };
+
+  const results = $derived.by(() => {
+    const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+    return data.posts.filter((p) => {
+      const text = `${p.title} ${p.description} ${p.tags.join(' ')}`.toLowerCase();
+      return words.every((w) => text.includes(w));
+    });
+  });
+
   const fmt = (d: string) =>
     new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', {
       year: 'numeric',
@@ -35,11 +50,22 @@
       </p>
     </div>
 
+    <input
+      type="search"
+      bind:value={query}
+      aria-label="Search blog posts"
+      placeholder="Search posts"
+      class="w-full mb-6 bg-white rounded-2xl border border-neutral-200/90 px-5 py-3 text-sm text-ink focus:border-saga outline-none"
+    />
+    <p class="sr-only" role="status">{results.length} posts found</p>
+
     {#if data.posts.length === 0}
       <p class="text-center text-neutral-500 text-sm">New posts are coming soon.</p>
+    {:else if results.length === 0}
+      <p class="text-center text-neutral-500 text-sm">No posts match your search.</p>
     {:else}
       <ul class="space-y-6">
-        {#each data.posts as post (post.slug)}
+        {#each results as post (post.slug)}
           <li>
             <a
               href={`/blog/${post.slug}`}
