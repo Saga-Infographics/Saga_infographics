@@ -41,7 +41,7 @@ Both views can't be right, and no official answer appeared in our results. Watch
 
 ### Can you restart the 14 days?
 
-Some guides say yes. One vendor guide describes removing all testers, waiting 48 hours, adding 12 new testers, and starting the count again. The [12 Testers for 14 Days guide](https://12-testers-for-14-days.github.io/blog/14-days-not-counting-fix-timeline) is written by a company that sells tester services, and no other source we found confirms the 48-hour wait. Another guide says each restart can add 14 or more days to a launch.
+Some guides say yes. One vendor guide describes removing all testers, waiting 48 hours, adding 12 new testers, and starting the count again. The [12 Testers for 14 Days guide](https://12-testers-for-14-days.github.io/blog/14-days-not-counting-fix-timeline/) is written by a company that sells tester services, and no other source we found confirms the 48-hour wait. Another guide says each restart can add 14 or more days to a launch.
 
 Treat a restart as a last resort. Before you remove testers, confirm the steps in Play Console or with Google Play support, because a mistake costs weeks.
 

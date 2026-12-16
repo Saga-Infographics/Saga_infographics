@@ -11,7 +11,7 @@ If Nepali text on your website shows as random Latin letters, empty boxes or not
 
 Preeti-style fonts map ordinary keyboard keys to Nepali shapes. The word नेपाल, for example, is stored as `g]kfn`, and it only looks Nepali when the Preeti font is installed. A visitor, a search engine or a browser without that font sees the keyboard letters. [Setopati's Unicode converter](https://en.setopati.com/unicode-converter) notes that Preeti text cannot be used on the internet without a Unicode Nepali font.
 
-Installing the font on the server does not solve it. One [Adobe Community thread](https://community.adobe.com/t5/illustrator-discussions/nepali-font-not-showing-when-copy-pasted-in-illustrator/m-p/15040595) describes installing Preeti and still getting broken text after copying Nepali into Illustrator. That is the same underlying problem: the stored characters are wrong, so no font can fix them on its own.
+Installing the font on the server does not solve it. One [Adobe Community thread](https://community.adobe.com/questions-652/nepali-font-not-showing-when-copy-pasted-in-illustrator-813762?postid=3020322) describes installing Preeti and still getting broken text after copying Nepali into Illustrator. That is the same underlying problem: the stored characters are wrong, so no font can fix them on its own.
 
 ## Step 1: Check what your text actually contains
 

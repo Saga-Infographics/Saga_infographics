@@ -5,7 +5,7 @@ date: 2026-11-25
 tags: YouTube Shorts, podcast clips, repurposing, video editing
 ---
 
-YouTube has extended its Studio clips tool to Shorts. You can cut a segment of a long video, such as a podcast episode, and reframe it as a vertical Short. As of November 2026, the change was announced in a YouTube Help Community post aimed at podcast creators, as [Search Engine Journal reports](https://searchenginejournal.com/youtube-studio-clips-podcast-episodes-shorts/597408). The coverage agrees on the core feature, but the details vary, and one official help page contradicts the announcement. This post separates what is reported from what you should check on your own channel.
+YouTube has extended its Studio clips tool to Shorts. You can cut a segment of a long video, such as a podcast episode, and reframe it as a vertical Short. As of November 2026, the change was announced in a YouTube Help Community post aimed at podcast creators, as [Search Engine Journal reports](https://www.searchenginejournal.com/youtube-studio-clips-podcast-episodes-shorts/597408/). The coverage agrees on the core feature, but the details vary, and one official help page contradicts the announcement. This post separates what is reported from what you should check on your own channel.
 
 ## What the announcement covers
 
@@ -54,3 +54,5 @@ We could not open YouTube's help pages, Search Engine Journal, ppc.land or eMark
 ## Where Saga fits
 
 Turning a long episode into Shorts is mostly a short-form editing job, and the native tool is a starting point rather than a finished edit. If you would rather have an editor handle the clips, captions and a final review, see our [YouTube Shorts editing](/services/youtube-shorts) service. You can also [contact us](/contact) with a link to your episode and ask what we would cut.
+
+If your podcast has video on Spotify too, check the [Spotify Partner Program requirements](/blog/spotify-partner-program-requirements-2026-video-podcasts).

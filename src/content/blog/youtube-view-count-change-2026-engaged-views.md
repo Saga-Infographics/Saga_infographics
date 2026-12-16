@@ -13,7 +13,7 @@ This guide relies on news coverage and third-party explainers, since we could no
 
 YouTube announced the change on August 17, 2026, and it took effect on August 24, 2026, according to [Business Today's coverage](https://www.businesstoday.in/amp/technology/news/story/youtube-changes-how-video-views-are-counted-heres-whats-changed-549761-2026-08-18). Under the new rule, a public view registers when playback starts. Before this, long-form videos needed a minimum watch time that YouTube did not publish. Some coverage estimates it at about 30 seconds, but that figure is not confirmed by YouTube.
 
-This is not the first time YouTube has changed Shorts counting. On March 31, 2025, a Short began counting when it started or replayed, as [TechCrunch reported](https://techcrunch.com/2025/03/26/youtube-is-changing-how-youtube-shorts-views-are-counted). The 2026 change extends the same logic to all formats.
+This is not the first time YouTube has changed Shorts counting. On March 31, 2025, a Short began counting when it started or replayed, as [TechCrunch reported](https://techcrunch.com/2025/03/26/youtube-is-changing-how-youtube-shorts-views-are-counted/). The 2026 change extends the same logic to all formats.
 
 ## Why the numbers can jump without real growth
 

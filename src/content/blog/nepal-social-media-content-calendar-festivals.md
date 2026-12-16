@@ -30,7 +30,7 @@ I could not open the official notice from this session, so treat these as second
 
 ## Step 2: Schedule before the break, not during it
 
-Plan the posts for each holiday window ahead of time. Content recycling helps here. GoDaddy's small-business guide notes that recycling content can stop you from inventing new topics on the fly ([GoDaddy](https://www.godaddy.com/resources/au/smallbusiness/how-to-build-a-social-content-calendar.md)). For Tihar, pick two or three evergreen Reels or Shorts you already have, schedule them for the break, and use the time off to shoot and edit the next batch.
+Plan the posts for each holiday window ahead of time. Content recycling helps here. GoDaddy's small-business guide notes that recycling content can stop you from inventing new topics on the fly ([GoDaddy](https://www.godaddy.com/resources/au/smallbusiness/how-to-build-a-social-content-calendar)). For Tihar, pick two or three evergreen Reels or Shorts you already have, schedule them for the break, and use the time off to shoot and edit the next batch.
 
 ## Step 3: Decide the language of each post
 

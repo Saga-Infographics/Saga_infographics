@@ -88,7 +88,7 @@
         own separate products
         (<a href="https://smm.saga.com.np" target="_blank" rel="noopener noreferrer">SMM Panel</a>
         and
-        <a href="https://fms.saga.com.np" target="_blank" rel="noopener noreferrer">FMS</a>), social
+        FMS), social
         media platforms, and the Google Form used to receive inquiries. Your use of those services
         is governed by their own terms and privacy policies. We are not responsible for their
         availability, content, changes, or actions.

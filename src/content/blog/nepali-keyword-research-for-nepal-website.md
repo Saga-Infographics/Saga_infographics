@@ -9,7 +9,7 @@ To research keywords for a Nepal website, collect the terms a customer would typ
 
 ## Why one keyword list is not enough
 
-Nepali searchers do not all use the same language. Third-party keyword data for Nepali sites shows queries that pair an English word with Nepali, such as "[word] meaning in Nepali", and Nepali and English exam queries on study-notes sites ([Semrush overview of a Nepali dictionary site](https://sv.semrush.com/website/nepalidictionary.app/overview); [Semrush overview of a Nepali notes site](https://nl.semrush.com/website/nepalenotes.com/overview)). These are third-party estimates, not Google data, but they show mixed-language searches are common enough to plan for.
+Nepali searchers do not all use the same language.
 
 A Nepal app-store guide makes the same point from a different angle. It advises researching Nepali equivalents of English keywords, because direct translations often miss the terms people actually type ([AppDrift's Nepal guide](https://appdrift.co/app-store-optimization/nepal)). That is a vendor page, so use it as a prompt to test, not as proof.
 
@@ -53,3 +53,5 @@ Public data on Nepali-script searches is thin. The sources we found were vendor 
 ## Where Saga fits
 
 Keyword research only pays off when the site answers the queries it finds. Saga Infographics builds websites and apps and makes short-form video. If your research shows that a Nepali-language page or a new section is needed, [Saga's web development service](/services/web-development) can build it. To talk through a specific site, [contact Saga](/contact).
+
+If you publish in both languages, also read our [hreflang guide for a Nepali and English website](/blog/hreflang-nepali-english-website).

@@ -53,6 +53,6 @@ The signup page shows the current registration fee. We did not confirm the amoun
 
 ## How this compares with Apple
 
-Apple's [enrollment page](https://developer.apple.com/support/enrollment/) does not list countries, so there is no official yes or no for Nepal. Our [Apple developer account post](/blog/apple-developer-account-nepal) covers what Apple's rules say and what to check if an enrollment stalls. Google's table is more specific about Nepal, but it separates developer registration from merchant registration. That separation is the part most Nepali developers need to understand before they plan a paid app.
+Apple's [enrollment page](https://developer.apple.com/help/account/membership/program-enrollment/) does not list countries, so there is no official yes or no for Nepal. Our [Apple developer account post](/blog/apple-developer-account-nepal) covers what Apple's rules say and what to check if an enrollment stalls. Google's table is more specific about Nepal, but it separates developer registration from merchant registration. That separation is the part most Nepali developers need to understand before they plan a paid app.
 
 If you are planning an Android app and want help scoping it before you buy any accounts, [get in touch with Saga Infographics](/contact). If the app will be a web app first, the [web development service](/services/web-development) is the closer fit. This post does not cover account setup.

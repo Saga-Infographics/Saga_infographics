@@ -9,7 +9,7 @@ A redirect back to your site does not prove that a customer paid. On an eSewa or
 
 ## Why the redirect is not enough
 
-Khalti's ePayment docs say the return URL carries the `pidx` and a status such as Completed, Pending or User canceled. A Pending status means you should call the lookup API. The docs call the lookup result the final validation, not the redirect parameters ([Khalti ePayment docs](https://docs.khalti.com/khalti-epayment)).
+Khalti's ePayment docs say the return URL carries the `pidx` and a status such as Completed, Pending or User canceled. A Pending status means you should call the lookup API. The docs call the lookup result the final validation, not the redirect parameters ([Khalti ePayment docs](https://docs.khalti.com/khalti-epayment/)).
 
 eSewa's developer pages make the same point from another angle. The ePay v2 page says the merchant should compare the signature eSewa sends with one the merchant generates. The ePay page says that if no response arrives within five minutes, the status check API can confirm the payment ([eSewa ePay](https://developer.esewa.com.np/pages/Epay)).
 
@@ -18,7 +18,7 @@ Community code follows the same pattern. The eSewa PHP SDK keeps a status check 
 ## The flow, step by step
 
 1. **Create the order on your server** with a pending status and a unique reference. Store the amount you expect to receive.
-2. **Start the payment from your server**, not from the browser. Khalti's getting-started guide describes a server request that returns a `pidx` and a `payment_url`. You keep the `pidx` and redirect the customer to the URL ([Khalti getting started](https://docs.khalti.com/getting-started)).
+2. **Start the payment from your server**, not from the browser. Khalti's getting-started guide describes a server request that returns a `pidx` and a `payment_url`. You keep the `pidx` and redirect the customer to the URL ([Khalti getting started](https://docs.khalti.com/getting-started/)).
 3. **Send the customer to the eSewa payment form.** A community Laravel guide says the signature covers `total_amount`, `transaction_uuid` and `product_code` ([DEV Community guide](https://dev.to/pembans/step-by-step-guide-to-integrate-esewa-epay-v2-with-laravel-and-livewire-50bk)). Check the field list on eSewa's own page before you rely on it.
 4. **The customer returns** to your success or failure URL.
 5. **Verify on the server.** For Khalti, call the lookup endpoint with the `pidx`. For eSewa, compare the returned signature and use the status check if the response is missing or unclear.

@@ -17,7 +17,7 @@ Keep those two questions apart. The sitemap status is about one file. Indexing i
 
 Sources point to two common causes.
 
-- **The server could not serve Googlebot.** [Search Engine Journal's write-up](https://www.searchenginejournal.com/google-explains-couldnt-fetch-sitemap-errors/) says that if the server is overloaded, or Google has used up the site's available crawl capacity, Search Console may show "couldn't fetch."
+- **The server could not serve Googlebot.** [Search Engine Journal's write-up](https://www.searchenginejournal.com/google-explains-couldnt-fetch-sitemap-errors/592040/) says that if the server is overloaded, or Google has used up the site's available crawl capacity, Search Console may show "couldn't fetch."
 - **Google has not got to the file.** A [ppc.land report](https://ppc.land/google-may-skip-sitemaps-on-sites-it-deems-low-quality/) on a podcast episode published on 1 October 2026 says John Mueller described the status as often unrelated to the XML itself. In that account, Google may be too busy, or see too little demand for the file, to fetch it. Listen to the episode yourself before relying on the detail, since I could only read the report.
 
 ## A checklist to run in order
@@ -47,3 +47,5 @@ In practice, the table below is a safer reading:
 If the sitemap loads in a private window, responds quickly, is not blocked by robots.txt or bot rules, and still shows an error for a long time, the problem is usually not in one file. Check your indexing reports and the pages that matter most. Long delays are common in the community threads, so do not resubmit the same file every day.
 
 A sitemap is one signal among several. Crawlable links, fast responses and clean page addresses all help Google find and read your site. If you are planning a new site or want to talk through an existing one, see our [web development service](/services/web-development) or [contact us](/contact).
+
+Search Console also has a newer view for AI features. See our note on the [generative AI report](/blog/search-console-generative-ai-report).

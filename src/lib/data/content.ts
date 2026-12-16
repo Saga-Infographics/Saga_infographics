@@ -14,11 +14,6 @@ export const PRODUCTS: ProductLink[] = [
     name: 'SMM Panel',
     description: 'Social media marketing & growth panel',
     url: 'https://smm.saga.com.np'
-  },
-  {
-    name: 'FMS',
-    description: 'File / financial management system',
-    url: 'https://fms.saga.com.np'
   }
 ];
 
@@ -187,7 +182,7 @@ export const SERVICES: ServiceItem[] = [
     badgeTextColor: 'text-[#FF4D23]',
     features: ['Full Video Editing', 'Storyboarding', 'Sound Design & Mixing', 'Dedicated Editor'],
     seo: {
-      title: 'Video Editing & Content Creation Services | Saga Infographics',
+      title: 'Video Editing & Content Creation Services | Saga',
       description: 'End-to-end video post-production for brands, agencies, course creators and founders: editing, storyboarding and sound design.',
       h1: 'Video Editing & Content Creation for Brands and Creators',
       paragraphs: ['Saga provides full video post-production for brands, agencies, course creators and founder-led channels, from storyboarding through final export.', 'You get a dedicated editor who learns your style, plus sound design and mixing, so your content stays consistent as volume grows.'],

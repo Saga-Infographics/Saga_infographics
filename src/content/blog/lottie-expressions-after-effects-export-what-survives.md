@@ -11,7 +11,7 @@ This post covers what the sources say as of December 2026. I could open the Lott
 
 ## What the changelog shows about expressions
 
-The clearest source I could open is the [lottie-web changelog on GitHub](https://www.github.com/airbnb/lottie-web/blob/master/History.md). It lists expression work in almost every major release line. A few entries show the direction of travel:
+The clearest source I could open is the [lottie-web changelog on GitHub](https://github.com/airbnb/lottie-web/blob/master/History.md). It lists expression work in almost every major release line. A few entries show the direction of travel:
 
 | Version | Changelog entry (paraphrased or quoted) |
 |---|---|
@@ -68,7 +68,7 @@ If an animation on your site breaks after export and you want it checked or rebu
 
 ## Sources
 
-- [lottie-web History.md (changelog), airbnb/lottie-web](https://www.github.com/airbnb/lottie-web/blob/master/History.md): opened; the version entries above are quoted or paraphrased from it.
+- [lottie-web History.md (changelog), airbnb/lottie-web](https://github.com/airbnb/lottie-web/blob/master/History.md): opened; the version entries above are quoted or paraphrased from it.
 - [Bodymovin on aescripts](https://aescripts.com/bodymovin/): search summary only; not opened.
 - [Lottie compatibility, LottieFiles docs](https://docs.lottiefiles.com/en/integrations/after-effects/09_lottie-compatibility): search summary only; not opened.
 - [Lottie vs After Effects Expression, LottieFiles forum](https://forum.lottiefiles.com/t/lottie-vs-after-effects-expression/2267): search result only; not opened.

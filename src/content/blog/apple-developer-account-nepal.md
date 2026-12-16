@@ -9,7 +9,7 @@ Apple's enrollment page does not say whether Nepal is a supported country, so th
 
 ## What Apple's enrollment page says
 
-Apple's [enrollment support page](https://developer.apple.com/support/enrollment/) and the [Developer Program page](https://developer.apple.com/programs/) set out these rules:
+Apple's [enrollment support page](https://developer.apple.com/help/account/membership/program-enrollment/) and the [Developer Program page](https://developer.apple.com/programs/) set out these rules:
 
 - **Account and age.** You need an Apple Account with two-factor authentication turned on and must be the legal age of majority in your region. Apple gives no numeric age.
 - **Legal name.** An individual's legal name is listed as the seller on the App Store. Apple says an alias, nickname or company name in the first or last name field will delay approval.

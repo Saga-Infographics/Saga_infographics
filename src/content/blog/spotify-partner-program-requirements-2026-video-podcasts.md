@@ -9,7 +9,7 @@ As of November 2026, there is no single set of Spotify Partner Program requireme
 
 ## What changed in January 2026
 
-Spotify announced a broader set of eligibility thresholds on January 7, 2026, under the headline ["Get engagement, get paid"](https://newsroom.spotify.com/2026-01-07/spotify-partner-program-updates). [TechCrunch's coverage](https://www.techcrunch.com/2026/01/07/spotify-lowers-monetization-threshold-for-video-podcasts) described the change as a lower bar for video podcasters. We could only read excerpts of the announcement, so the figures below come from news summaries.
+Spotify announced a broader set of eligibility thresholds on January 7, 2026, under the headline ["Get engagement, get paid"](https://newsroom.spotify.com/2026-01-07/spotify-partner-program-updates/). [TechCrunch's coverage](https://techcrunch.com/2026/01/07/spotify-lowers-monetization-threshold-for-video-podcasts/) described the change as a lower bar for video podcasters. We could only read excerpts of the announcement, so the figures below come from news summaries.
 
 The older rules, as TechCrunch described them, were 12 published episodes, 10,000 consumption hours in the previous 30 days, and at least 2,000 people streaming. Later reports describe the new bar as three published episodes, 2,000 consumption hours and 1,000 engaged listeners over the previous 30 days. Spotify also says the program uses streams, not plays, to decide eligibility and revenue, so a video view on YouTube or Instagram does not count toward these numbers.
 

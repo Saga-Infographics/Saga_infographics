@@ -41,7 +41,7 @@ Treat these as starting points to test. One source reports that Shorts between 5
 
 A longer Short only helps if people keep watching. A 45-second video that most viewers finish usually beats a 2-minute video that most viewers abandon in the first few seconds. Guides on short-form editing keep returning to the same advice:
 
-- **Open with the payoff or a strong hook.** The first one to three seconds decide whether people stay. [Splice](https://spliceapp.com/blog/mastering-short-form-video-editing-guide/) and [ClipSpeed](https://www.clipspeed.ai/blog/hook-first-second-video-retention.html) both stress this.
+- **Open with the payoff or a strong hook.** The first one to three seconds decide whether people stay. [ClipSpeed](https://www.clipspeed.ai/blog/hook-first-second-video-retention.html) stresses this.
 - **Cut dead air.** Jump cuts remove filler and keep the pace up. Aim for roughly 1-3 seconds per shot.
 - **Add captions.** Many people watch with the sound off.
 - **Keep effects simple.** Too many transitions and effects distract from the message.

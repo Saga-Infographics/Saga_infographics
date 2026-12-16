@@ -39,7 +39,7 @@ export async function onRequestPost(context) {
 }
 ```
 
-Read the body only once. If you call `request.formData()`, reading `request.body` afterwards throws an error, according to a [Workers example](https://developers.cloudflare.com/workers/examples/read-post). Keep the Turnstile secret in your Pages environment settings, not in the HTML.
+Read the body only once. If you call `request.formData()`, reading `request.body` afterwards throws an error, according to a [Workers example](https://developers.cloudflare.com/workers/examples/read-post/). Keep the Turnstile secret in your Pages environment settings, not in the HTML.
 
 ## Option 3: a mailto link
 
@@ -57,7 +57,7 @@ A `mailto:` link needs no backend. It opens the visitor's own email app with an 
 
 Turnstile is Cloudflare's challenge widget. The token it creates has to be checked on your server, not in the browser. Cloudflare's [server-side validation guide](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/) says a token can be invalid, expired or already used, so skipping the server check leaves the form open.
 
-Three details matter in practice, based on Cloudflare's [token validation page](https://developers.cloudflare.com/turnstile/turnstile-analytics/token-validation):
+Three details matter in practice, based on Cloudflare's [token validation page](https://developers.cloudflare.com/turnstile/turnstile-analytics/token-validation/):
 
 - A token is valid for 300 seconds (5 minutes) from when it was generated.
 - Each token is meant to be used once. A second check of the same token returns an error saying it was already consumed.

@@ -25,7 +25,7 @@ This is a reversal. In July 2024, YouTube said custom thumbnails for Shorts were
 
 Open YouTube Studio in a desktop browser, go to Content, and click the edit (pencil) icon on the Short. A [creator news roundup](https://uppbeat.io/blog/creator-news/youtube-studio-adds-custom-shorts-thumbnails-and-ai-thumbnail-generation) describes the new thumbnail option in Studio. If there is no upload option, your channel has probably not reached the rollout yet. Check again later rather than building your process around it.
 
-One [vidIQ guide](https://blog.vidiq.com/blog/post/youtube-shorts-custom-thumbnails/) claims desktop uploads reached most accounts during 2025. That conflicts with the July 2026 coverage, and we found no source that settles it, so treat the 2025 claim as unconfirmed.
+One [vidIQ guide](https://vidiq.com/blog/post/youtube-shorts-custom-thumbnails/) claims desktop uploads reached most accounts during 2025. That conflicts with the July 2026 coverage, and we found no source that settles it, so treat the 2025 claim as unconfirmed.
 
 ## Uploading on desktop
 

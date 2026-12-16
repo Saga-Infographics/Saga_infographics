@@ -60,3 +60,5 @@ Apple gives only the month, not a day. The screenshot rule names iOS 27.1, while
 ## Where this fits
 
 Screenshots are the design side of an app listing, and the sizes above are the part Apple has written down. Saga Infographics works on web and app development. The [web development service](/services/web-development) covers site builds, and if you are planning an app and want to talk through the screens and scope, you can [contact us](/contact). Store submission is not among the services listed on our site, so ask us about scope before assuming it is included.
+
+If a web app is enough for your project, see [what works with PWA push notifications on iPhone](/blog/pwa-push-notifications-iphone-2026).

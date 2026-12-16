@@ -13,7 +13,7 @@ Instagram's Edits app received several updates in 2026. The one that matters for
 
 - **Bilingual captions:** captions are translated into a second language, as [MediaBrief](https://mediabrief.com/instagram-introduces-bilingual-captions-for-creators-on-edits/) and [FoneArena](https://www.fonearena.com/blog/486573/instagram-edits-bilingual-captions-overlay-templates-clip-lock-seasonal-sound-effects.html/amp) both report.
 - **Overlay templates and clip lock:** templates can now carry overlays, and you can lock selected clips so they stay in place when a template is reused. FoneArena reports this too.
-- **Seasonal sound effects:** new effects were added, including one called "summer energy," according to [CSR Journal](https://thecsrjournal.in/instagram-introduces-bilingual-captions-creative-tools-latest-update/).
+- **Seasonal sound effects:** new effects were added, including one called "summer energy," according to [CSR Journal](https://thecsrjournal.in/instagram-introduces-bilingual-captions-creative-tools-latest-update).
 
 The reports do not agree on every detail. [Onlinemarketing.de](https://onlinemarketing.de/social-media-marketing/bilingual-captions-reels-reichweite-neue-zielgruppen) dates its coverage 2 July 2026, while MediaBrief gives 5 July. [The Peninsula](https://thepeninsulaqatar.com/article/05/07/2026/instagram-launches-update-for-video-editing-app-edits) describes a feature that translates comments and captions into more than 15 languages, which is not quite the caption feature the other outlets describe. We could not open most of these pages from our research environment, so the details above come from search summaries of the articles. Treat the exact wording as unverified.
 

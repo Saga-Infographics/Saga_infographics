@@ -23,7 +23,7 @@ Nepali is written in Devanagari, the same script as Hindi. The script alone does
 
 The problems people describe include:
 
-- **Conjuncts breaking apart.** Premiere Pro users report that Devanagari compound letters look correct in the text panel but separate in the program monitor. A reply in [a September 2025 Adobe community thread](https://community.adobe.com/t5/premiere-pro-bugs/hindi-devanagari-font-ligature-issue-broken-syllables-not-connecting-problem-help/idc-p/15495347) says the team could confirm that zero-width joiner characters in pasted text cause the problem. We could only read this in a search summary, we could not confirm who wrote the reply, and another participant said typing the text gave the same result.
+- **Conjuncts breaking apart.** Premiere Pro users report that Devanagari compound letters look correct in the text panel but separate in the program monitor. A reply in [a September 2025 Adobe community thread](https://community.adobe.com/bug-reports-728/hindi-devanagari-font-ligature-issue-broken-syllables-not-connecting-problem-help-1332047?postid=7391991) says the team could confirm that zero-width joiner characters in pasted text cause the problem. We could only read this in a search summary, we could not confirm who wrote the reply, and another participant said typing the text gave the same result.
 - **Wrong character order.** A [KDE bug report](https://bugs.kde.org/show_bug.cgi?id=504129) describes Hindi SRT subtitles where a word such as कोशिश (try) displayed with its letters out of order. The same file rendered correctly in Shotcut, DaVinci Resolve and Premiere Pro. The summary we read said the report was still waiting for more information.
 
 These are reports from other editors and users, not a list of confirmed bugs in the version you use. Run your own test:
@@ -32,7 +32,7 @@ These are reports from other editors and users, not a list of confirmed bugs in 
 2. Type the line in one text layer and paste it in another. Compare them.
 3. Switch to a different font with Devanagari support and compare again.
 4. Export the clip and watch it on a phone. Device fonts differ, so the text may look different on another phone.
-5. In Premiere Pro, forum users report that setting the text engine to South Asian in the title or caption styling sometimes fixes the display. A [2021 Adobe forum thread about Hindi subtitles](https://community.adobe.com/t5/premiere-pro-discussions/premiere-pro-2021-update-hindi-subtitles-no-longer-working/m-p/12355816) is one place this appears, but it is a user's report, not an official fix.
+5. In Premiere Pro, forum users report that setting the text engine to South Asian in the title or caption styling sometimes fixes the display. A [2021 Adobe forum thread about Hindi subtitles](https://community.adobe.com/questions-729/premiere-pro-2021-update-hindi-subtitles-no-longer-working-1377738?postid=5329249) is one place this appears, but it is a user's report, not an official fix.
 
 Some users also suggest pasting through a plain text editor first to strip hidden formatting. That is untested. A plain text editor does not show zero-width joiners either, so this is a guess to test, not a fix to trust.
 

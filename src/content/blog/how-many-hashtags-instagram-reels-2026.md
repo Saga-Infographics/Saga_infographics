@@ -10,7 +10,7 @@ As of November 2026, the most recent reports say Instagram lets you use **up to 
 
 ## What was reported in December 2025
 
-Two news outlets covered a hashtag limit in the same week. [BetaNews](https://betanews.com/2025/12/19/instagram-puts-a-limit-on-hashtag-usage/) ran "Instagram puts a limit on hashtag usage," and [Business Today](https://www.businesstoday.in/technology/news/story/no-more-hashtag-stuffing-instagram-limits-hashtag-usage-to-just-5-per-reel-and-post-507444-2025-12-19) headlined the change as limiting hashtag use to five per Reel and post. [Later's guide](https://later.com/blog/instagram-hashtags/amp) says the five-hashtag cap began rolling out in December 2025 and calls it a platform-enforced limit, not a best practice.
+Two news outlets covered a hashtag limit in the same week. [BetaNews](https://betanews.com/article/instagram-puts-a-limit-on-hashtag-usage/) ran "Instagram puts a limit on hashtag usage," and [Business Today](https://www.businesstoday.in/technology/news/story/no-more-hashtag-stuffing-instagram-limits-hashtag-usage-to-just-5-per-reel-and-post-507444-2025-12-19) headlined the change as limiting hashtag use to five per Reel and post. [Later's guide](https://later.com/blog/ultimate-guide-to-using-instagram-hashtags/) says the five-hashtag cap began rolling out in December 2025 and calls it a platform-enforced limit, not a best practice.
 
 Treat these as one claim, not three confirmations. Most of the other pages we found repeat the same figure, and we could not open the two news articles directly, so we read them only through search excerpts.
 
@@ -23,7 +23,7 @@ Search for this question and you will find guides with different numbers:
 | Up to five per post and Reel | BetaNews, Business Today, Later | No quote from Instagram in what we could read |
 | Three to five is the official advice | [Sendible](https://www.sendible.com/insights/hashtags-for-instagram-reels), citing Instagram's Creators account | We could not find the Creators post itself |
 | Up to 30 per caption | [RecurPost](https://recurpost.com/instagram-scheduler/instagram-hashtag-limits-and-placement-rules/), which says the API still accepts 30 | Does not say whether the app enforces a lower number |
-| Fewer tags did not clearly help reach | [Hootsuite's experiment](https://blog.hootsuite.com/experiment-reels-hashtags) | Written before the cap, so less relevant now |
+| Fewer tags did not clearly help reach | [Hootsuite's experiment](https://blog.hootsuite.com/experiment-reels-hashtags/) | Written before the cap, so less relevant now |
 
 Earlier, [Social Media Today](https://www.socialmediatoday.com/news/instagrams-testing-new-limits-on-how-many-hashtags-you-can-add-to-your-pos/707471/) reported tests that limited some users to three hashtags. That was a test, not a confirmed rule, and we could not confirm its date.
 
@@ -44,7 +44,7 @@ Guides disagree on whether hashtags still feed discovery, and we found no Instag
 
 ## Pick tags that fit the Reel
 
-Whatever the limit, the tags you use matter more than the count. [ManyChat's guide](https://manychat.com/blog/instagram-hashtags/) suggests cutting any tag you cannot explain for that specific post. [SocialPilot](https://www.socialpilot.co/?p=727877) suggests roughly two broad tags and three niche tags within a five-tag set, which is a reasonable starting point if you cannot find a rule you trust.
+Whatever the limit, the tags you use matter more than the count. [ManyChat's guide](https://manychat.com/blog/instagram-hashtags/) suggests cutting any tag you cannot explain for that specific post. [SocialPilot](https://www.socialpilot.co/instagram-marketing/instagram-reels-hashtags) suggests roughly two broad tags and three niche tags within a five-tag set, which is a reasonable starting point if you cannot find a rule you trust.
 
 Here is a simple example. Say your Reel is a 30-second beginner dance tutorial. A long list might include #Reels, #Viral, #Dance, #Fyp and #Trending, plus several more. Those are broad and do not describe the video. A five-tag set that fits the Reel could be #DanceTutorial, #BeginnerDance, #LearnToDance, #DanceReels and #Choreography. Each one says something specific about what viewers will see. Use the set on a few posts and compare the results in your own insights before you settle on a list.
 

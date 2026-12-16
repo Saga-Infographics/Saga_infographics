@@ -54,7 +54,8 @@
 </script>
 
 <svelte:head>
-  <title>{meta.title} | Saga Infographics</title>
+  <!-- Search results cut titles at about 60 characters, so drop the brand when it will not fit. -->
+  <title>{meta.title.length > 40 ? meta.title : `${meta.title} | Saga Infographics`}</title>
   <meta property="article:published_time" content={meta.date} />
   <meta name="description" content={meta.description} />
   {@html articleJsonLd}

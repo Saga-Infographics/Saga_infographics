@@ -31,7 +31,7 @@ One gap in the official advice is that it says "2K" without giving pixel dimensi
 
 Several guides say Instagram re-compresses every upload, so a higher-resolution file does not guarantee a sharper Reel ([ManyChat](https://manychat.com/blog/the-right-instagram-reel-size/)). A 2K export gives the platform more detail to compress. None of the sources we read showed that this detail survives the upload.
 
-HDR adds a second question. Instagram recommends it, but ManyChat advises against it for iPhone footage. In one [Adobe Community thread](https://community.adobe.com/t5/premiere-pro-discussions/instagram-reels-how-to-upload-hdr/m-p/13544657), a user says the HDR look was off-putting and switched to SDR. Another commenter says Instagram no longer uses SDR-only uploads. These are user experiences, not tests.
+HDR adds a second question. Instagram recommends it, but ManyChat advises against it for iPhone footage. In one [Adobe Community thread](https://community.adobe.com/questions-729/instagram-reels-how-to-upload-hdr-1398136), a user says the HDR look was off-putting and switched to SDR. Another commenter says Instagram no longer uses SDR-only uploads. These are user experiences, not tests.
 
 ## How to test both settings
 
@@ -43,6 +43,6 @@ HDR adds a second question. Instagram recommends it, but ManyChat advises agains
 
 ## Until you have tested
 
-The 1080 × 1920, 30fps, SDR setting is the baseline most third-party guides agree on, and it is the one with the most consistent exact specifications across the sources we found. Treat Instagram's 2K and HDR advice as the alternative to test against it. Edits exports carry no watermark, according to [TechYorker](https://techyorker.com/?p=437818), so the same file can go to other platforms too. If you plan to, read our guide to [reposting the same video](/blog/repost-same-video-shorts-reels-tiktok-2026) first.
+The 1080 × 1920, 30fps, SDR setting is the baseline most third-party guides agree on, and it is the one with the most consistent exact specifications across the sources we found. Treat Instagram's 2K and HDR advice as the alternative to test against it. Edits exports carry no watermark, according to [TechYorker](https://techyorker.com/how-to-use-instagram-edits-app-for-reels-and-short-videos/), so the same file can go to other platforms too. If you plan to, read our guide to [reposting the same video](/blog/repost-same-video-shorts-reels-tiktok-2026) first.
 
 If you would rather have an editor handle export settings, captions and sizing for your Reels, our [Instagram Reels editing service](/services/instagram-reels) covers that work, with a 48-hour turnaround. [Contact us](/contact) to talk about a specific project.

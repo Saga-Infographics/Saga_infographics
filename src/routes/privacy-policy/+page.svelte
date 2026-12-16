@@ -42,7 +42,7 @@
         This policy covers the Saga Infographics marketing website only. Our separate products —
         <a href="https://smm.saga.com.np" target="_blank" rel="noopener noreferrer">SMM Panel</a>
         and
-        <a href="https://fms.saga.com.np" target="_blank" rel="noopener noreferrer">FMS</a>
+        FMS
         — are governed by their own privacy policies.
       </p>
 

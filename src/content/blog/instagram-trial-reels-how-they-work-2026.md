@@ -14,7 +14,7 @@ Most guides agree on the basics:
 
 - The Reel is shown to people who do not follow you. It stays off your followers' feeds and off your profile grid while it is on trial ([Postfa](https://postfa.st/blog/instagram-trial-reels)).
 - A trial is unlisted, not private. One guide warns that someone can still see it if it is sent to them in a DM.
-- Insights arrive about a day after posting. Guides suggest waiting until around the 24-hour mark before you judge the numbers ([Inro](https://www.inro.social/blog/what-is-a-reel-trial-and-how-does-it-work)).
+- Insights arrive about a day after posting. Guides suggest waiting until around the 24-hour mark before you judge the numbers ([Inro](https://www.inro.social/blog/what-is-a-reel-trial)).
 
 ## Share it yourself, or let Instagram decide
 

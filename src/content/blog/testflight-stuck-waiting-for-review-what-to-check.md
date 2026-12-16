@@ -11,7 +11,7 @@ We checked Apple's help pages and a sample of Apple Developer Forums threads in 
 
 ## What Apple's help pages say
 
-Apple ties the review to external testing: "If you invite external testers, your beta build may require review." The [TestFlight overview](https://developer.apple.com/help/app-store-connect/test-a-beta-version/overview-of-testflight/) says the first build added to an external group is sent to App Review to be checked against the App Review Guidelines. Later builds for the same version may not need a full review, and testing can begin once a build is approved.
+Apple ties the review to external testing: "If you invite external testers, your beta build may require review." The [TestFlight overview](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/) says the first build added to an external group is sent to App Review to be checked against the App Review Guidelines. Later builds for the same version may not need a full review, and testing can begin once a build is approved.
 
 The same page sets two limits. A build can be tested for up to 90 days, after which it is unavailable to testers. You can invite up to 10,000 external testers. The page does not say how long a review takes, so treat any figure from a third-party guide as unverified.
 
@@ -30,7 +30,7 @@ Two other threads, [838104](https://developer.apple.com/forums/thread/838104) an
 
 **1. Read the exact status.** Open the build in App Store Connect and note what it says. The threads discuss "Waiting for Review". If the build shows another status, or has been rejected, follow that message instead.
 
-**2. Fill in the beta details.** Apple's [test information page](https://developer.apple.com/help/app-store-connect/test-a-beta-version/enter-test-information) says the Beta App Description is required. It also asks for a Feedback Email, which testers use to reach you and which is the reply-to address on invitations. We found no evidence that an incomplete form causes a delay, but it is the one step you fully control before you submit.
+**2. Fill in the beta details.** Apple's [test information page](https://developer.apple.com/help/app-store-connect/test-a-beta-version/provide-test-information/) says the Beta App Description is required. It also asks for a Feedback Email, which testers use to reach you and which is the reply-to address on invitations. We found no evidence that an incomplete form causes a delay, but it is the one step you fully control before you submit.
 
 **3. Tell a rejection from a wait.** A rejected build needs a fix, not patience. Forum threads include cases such as [a Guideline 2.1(a) rejection with no specific feedback](https://developer.apple.com/forums/thread/845934). Read the guideline Apple cites, fix what it points to, and upload a new build. If the feedback is vague, say so in your support request.
 

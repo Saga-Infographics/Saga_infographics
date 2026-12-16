@@ -11,7 +11,7 @@ Viber now requires transactional and OTP business messages to use templates that
 
 Viber's business messages fall into types, and the template rule applies only to some of them. Integrator guides describe the change in similar terms: transactional and OTP messages need a pre-approved template, and promotional messages do not ([Routee](https://docs.routee.net/docs/rakuten-viber-transactional-templates), [Apifon](https://kb.apifon.com/viber-transactional-and-otp-message-templates), [Dexatel](https://dexatel.com/blog/viber-business-messaging-changes/)).
 
-The date is where the sources differ. [Sleekflow](https://sleekflow.io/blog/viber-business) says all transactional messages need approved templates from 1 July 2026, and it dates Viber's announcement to 20 May 2026. [Infobip's release notes](https://www.infobip.com/docs/release-notes/glacier) and an [8x8 developer page](https://developer.8x8.com/connect/docs/viber/templates) give 15 July. We could not open Viber's own announcement, so we cannot say which date is right. Viber's business blog is the place to check: [forbusiness.viber.com](https://forbusiness.viber.com/en/blog).
+The date is where the sources differ. [Sleekflow](https://sleekflow.io/blog/viber-business) says all transactional messages need approved templates from 1 July 2026, and it dates Viber's announcement to 20 May 2026. [Infobip's release notes](https://www.infobip.com/docs/release-notes/glacier) and an [8x8 developer page](https://developer.8x8.com/connect/docs/viber/templates/) give 15 July. We could not open Viber's own announcement, so we cannot say which date is right. Viber's business blog is the place to check: [forbusiness.viber.com](https://www.forbusiness.viber.com/en/blog/).
 
 ## Transactional or promotional?
 
@@ -21,7 +21,7 @@ Promotional messages are offers and marketing. One integrator guide notes that t
 
 ## What it can cost
 
-The billing claim is the one most worth checking. Several sources say a transactional or OTP message sent without an approved template is charged at the promotional rate. [SendPulse](https://sendpulse.com/en/knowledge-base/viber/viber-template) describes the same outcome for service messages. These are vendor statements about how Viber bills, and we could not confirm them from Viber. Rate cards differ by country, and we found no published Nepal rate for either message type, so we have left out all price figures.
+The billing claim is the one most worth checking. Several sources say a transactional or OTP message sent without an approved template is charged at the promotional rate. [SendPulse](https://sendpulse.com/knowledge-base/viber/viber-template) describes the same outcome for service messages. These are vendor statements about how Viber bills, and we could not confirm them from Viber. Rate cards differ by country, and we found no published Nepal rate for either message type, so we have left out all price figures.
 
 ## How it works in Nepal
 

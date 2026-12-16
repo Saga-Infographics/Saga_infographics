@@ -15,7 +15,7 @@
 </script>
 
 <svelte:head>
-  <title>Viral Reels & YouTube Shorts Editing Agency | Saga Infographics</title>
+  <title>Viral Reels & YouTube Shorts Editing Agency | Saga</title>
   <meta
     name="description"
     content="Saga edits YouTube Shorts, Instagram Reels and TikTok videos with a 48-hour turnaround, plus React/Next.js web development, for creators and brands."

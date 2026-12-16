@@ -12,8 +12,8 @@ Yes, a progressive web app (PWA) can send push notifications to an iPhone, but o
 | Version | Year | What changed | Where we read it |
 |---|---|---|---|
 | iOS and iPadOS 16.4 | 2023 | Web Push for Home Screen web apps, enabled by default. Not supported inside Safari on iOS. | [Apple engineer's reply, Apple Developer Forums, July 2023](https://developer.apple.com/forums/thread/732594) |
-| iOS and iPadOS 18.4 | 2025 | Declarative Web Push for Home Screen web apps. Secondary coverage says it does not need a service worker. | [WebKit announcement](https://webkit.org/?p=16535), read as a search excerpt |
-| iOS and iPadOS 26 | 2025 | Any site added to the Home Screen from Safari opens as a web app by default, whether or not it was built as one. An "Open as Web App" toggle turns this off. | [heise.de](https://heise.de/-10749652) and [iDownloadBlog](https://www.idownloadblog.com/?p=1042117), read as search excerpts |
+| iOS and iPadOS 18.4 | 2025 | Declarative Web Push for Home Screen web apps. Secondary coverage says it does not need a service worker. | [WebKit announcement](https://webkit.org/blog/16535/meet-declarative-web-push/), read as a search excerpt |
+| iOS and iPadOS 26 | 2025 | Any site added to the Home Screen from Safari opens as a web app by default, whether or not it was built as one. An "Open as Web App" toggle turns this off. | [heise.de](https://heise.de/-10749652) and [iDownloadBlog](https://www.idownloadblog.com/2025/06/17/apple-ios-26-safari-web-apps-home-screen-bookmarks/), read as search excerpts |
 
 The 16.4 change is the one that matters most for push. The 18.4 and 26 changes are newer, and we could not open the WebKit page or Apple's full documentation from our session, so treat their details as secondary until you check the original.
 

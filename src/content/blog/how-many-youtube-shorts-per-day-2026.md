@@ -49,3 +49,5 @@ In August 2026, YouTube announced stricter eligibility for ads on Shorts, accord
 ## Putting it into a plan
 
 If you make your own Shorts, the best rhythm is the one you can hold for a month without the quality dropping. If you outsource editing, plan the batch in advance. Saga's [YouTube Shorts editing service](/services/youtube-shorts) and the services page both list a 48-hour turnaround, so a steady weekly batch of footage and scripts is easier to keep than a daily scramble. If you want help setting a schedule that fits your footage, [contact us](/contact).
+
+If you record a podcast, [Studio Clips can turn episodes into Shorts](/blog/youtube-studio-clips-podcast-to-shorts-2026).

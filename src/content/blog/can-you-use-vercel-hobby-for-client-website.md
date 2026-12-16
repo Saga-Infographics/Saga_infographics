@@ -12,9 +12,9 @@ These points are as of November 2026. Vercel's, Netlify's and Cloudflare's own p
 
 ## What the Vercel Hobby plan says
 
-The [Hobby plan documentation](https://vercel.com/docs/plans/hobby) describes the plan as personal and non-commercial, and says commercial use of the platform needs a Pro or Enterprise plan. [Vercel's Terms of Service](https://vercel.com/terms) use similar language but not identical wording: the docs say "personal only", while the terms say "personal or non-commercial". We found no official explanation of that gap, so the stricter reading is the safer one for client work.
+The [Hobby plan documentation](https://vercel.com/docs/plans/hobby) describes the plan as personal and non-commercial, and says commercial use of the platform needs a Pro or Enterprise plan. [Vercel's Terms of Service](https://vercel.com/legal/terms) use similar language but not identical wording: the docs say "personal only", while the terms say "personal or non-commercial". We found no official explanation of that gap, so the stricter reading is the safer one for client work.
 
-The terms also let Vercel change or discontinue the Hobby plan and shut down Hobby projects without notice. That matters for a client site, which has to stay online. The [pricing page](https://vercel.com/platforms/pricing) excerpt we saw lists Pro at $20 a month. Check the current figure before you budget.
+The terms also let Vercel change or discontinue the Hobby plan and shut down Hobby projects without notice. That matters for a client site, which has to stay online. The [pricing page](https://vercel.com/pricing) excerpt we saw lists Pro at $20 a month. Check the current figure before you budget.
 
 ## Is commercial use allowed on the Vercel Hobby plan?
 
@@ -30,13 +30,13 @@ A client who pays you for a site is almost certainly doing commercial work, so P
 
 Netlify's [introduction to its free plan](https://www.netlify.com/blog/introducing-netlify-free-plan.md) says the free plan can be used for commercial projects, personal sites and other experiments. A [Netlify community answer](https://answers.netlify.com/t/can-we-use-netlify-free-plan-for-commercial-purposes/41545) from January 2024 said the same, and a later staff reply in that thread agreed.
 
-The risk sits in the [Self-Serve Subscription Agreement](https://www.netlify.com/legal/self-serve-subscription-agreement.md). It lets Netlify change the terms for its free tier, discontinue that tier, and disable or remove any site on it without notice. A forum user called this a real problem for client projects, and a [community thread asks the same question](https://answers.netlify.com/t/is-the-free-tier-safe-for-client-projects/13535). The agreement also says that if your use goes beyond the free tier's capacity, you agree to pay extra fees. Netlify's [open source policy](https://www.netlify.com/legal/open-source-policy.md) is different: it excludes commercial projects, so it does not cover client sites.
+The risk sits in the [Self-Serve Subscription Agreement](https://www.netlify.com/legal/self-serve-subscription-agreement.md). It lets Netlify change the terms for its free tier, discontinue that tier, and disable or remove any site on it without notice. A forum user called this a real problem for client projects. The agreement also says that if your use goes beyond the free tier's capacity, you agree to pay extra fees. Netlify's [open source policy](https://www.netlify.com/legal/open-source-policy.md) is different: it excludes commercial projects, so it does not cover client sites.
 
 ## Cloudflare Pages: read the full terms
 
-Cloudflare's [Self-Serve Subscription Agreement](https://www.cloudflare.com/en-ca/terms/) covers the free tier too. The excerpts we found did not show a clause that either allows or bars a commercial client site on the free plan. They did show one restriction: the agreement bars processing or collecting personal or business credit card information on any web property that receives free services. If a client site takes payments, that clause matters, and it connects to the [payment verification questions in our eSewa and Khalti post](/blog/esewa-khalti-payment-verification-website).
+Cloudflare's [Self-Serve Subscription Agreement](https://www.cloudflare.com/terms/) covers the free tier too. The excerpts we found did not show a clause that either allows or bars a commercial client site on the free plan. They did show one restriction: the agreement bars processing or collecting personal or business credit card information on any web property that receives free services. If a client site takes payments, that clause matters, and it connects to the [payment verification questions in our eSewa and Khalti post](/blog/esewa-khalti-payment-verification-website).
 
-Cloudflare's [Pages limits page](https://developers.cloudflare.com/pages/platform/limits) lists 500 builds a month on the Free plan. That is a practical limit for a team that deploys often, but it says nothing about commercial use.
+Cloudflare's [Pages limits page](https://developers.cloudflare.com/pages/platform/limits/) lists 500 builds a month on the Free plan. That is a practical limit for a team that deploys often, but it says nothing about commercial use.
 
 ## Comparing the three before you deploy
 

@@ -27,7 +27,7 @@ Start with the root element:
   ...
 ```
 
-`ne` is the two-letter code for Nepali. An [Ohio State University Devanagari test page](https://u.osu.edu/drupaltraining/?p=271) uses the same code for its Nepali paragraph. We did not check whether a regional tag such as `ne-NP` changes anything for screen readers. The examples we found all use plain `ne`.
+`ne` is the two-letter code for Nepali. An [Ohio State University Devanagari test page](https://u.osu.edu/drupaltraining/2024/10/15/devanagari-script-languages-test-page-for-screen-readers/) uses the same code for its Nepali paragraph. We did not check whether a regional tag such as `ne-NP` changes anything for screen readers. The examples we found all use plain `ne`.
 
 ## Step 2: Mark mixed-language passages
 
@@ -41,7 +41,7 @@ Most real pages mix languages. Use the element that wraps the text in the other 
 | Hindi passage on a Nepali page | `<p lang="hi">...</p>` |
 | Nepali name in English text | No tag needed (proper name exception) |
 
-Devanagari is a script shared by several languages, and the script alone does not identify the language. The OSU [screen reader training page](https://u.osu.edu/drupaltraining/category/accessibility-2/screen-readers) marks Nepali as `lang="ne"` and Hindi as `lang="hi"`. It also notes that Garhwali, which uses Devanagari, has no ISO 639 code and is tagged as Hindi. For a Nepali page, the rule is simple: do not tag Nepali text as `hi` because the letters look alike.
+Devanagari is a script shared by several languages, and the script alone does not identify the language. The OSU [screen reader training page](https://u.osu.edu/drupaltraining/category/accessibility-2/screen-readers/) marks Nepali as `lang="ne"` and Hindi as `lang="hi"`. It also notes that Garhwali, which uses Devanagari, has no ISO 639 code and is tagged as Hindi. For a Nepali page, the rule is simple: do not tag Nepali text as `hi` because the letters look alike.
 
 ## Step 3: Check the labels, not just the paragraphs
 

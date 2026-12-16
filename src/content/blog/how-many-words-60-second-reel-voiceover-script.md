@@ -14,9 +14,9 @@ The published figures do not agree, and most come from voice-over, script and vi
 | Source | Context | Figure |
 |---|---|---|
 | [Typecast](https://typecast.ai/learn/words-per-minute-voice-over-script-length/) | Ordinary speech, 60-second script | about 120 to 150 words per minute; about 150 words per 60 seconds |
-| [Breadnbeyond](https://breadnbeyond.com/how-many-words-does-a-60-seconds-explainer-video-needs/) | 60-second explainer videos | 140 to 150 words, as its data found for high-converting scripts |
+| [Breadnbeyond](https://breadnbeyond.com/articles/how-many-words-does-a-60-seconds-explainer-video-needs/) | 60-second explainer videos | 140 to 150 words, as its data found for high-converting scripts |
 | [Teleprompter.com](https://www.teleprompter.com/blog/words-per-minute-speaking) | Scripted, prepared English delivery | 140 to 160 words per minute |
-| [VirtualSpeech](https://virtualspeech.com/?p=644) | Presentations, from its own dataset | median 111 per minute; middle half 86 to 133 |
+| [VirtualSpeech](https://virtualspeech.com/blog/average-speaking-rate-words-per-minute) | Presentations, from its own dataset | median 111 per minute; middle half 86 to 133 |
 | [Interspeech 2006 paper](https://www.ldc.upenn.edu/sites/default/files/interspeech2006-towards-integrated-understanding.pdf) | English and Chinese telephone conversations | average about 196 per minute |
 
 The spread is mostly about context. Conversation and presentations are not narrated video, and only the vendor guides give a 60-second word count. Treat 130 to 150 as a planning range, then test it.

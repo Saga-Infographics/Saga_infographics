@@ -11,7 +11,7 @@ This guide covers the built-in options on Instagram Reels, YouTube Shorts and Ti
 
 ## Instagram Reels: the Captions sticker
 
-According to guides from [Kapwing](https://kapwing.com/resources/instagram-reels-captions) and [CapCut](https://www.capcut.com/resource/how-to-add-captions-to-reels), the built-in route works like this:
+According to guides from [Kapwing](https://www.kapwing.com/resources/instagram-reels-captions/) and [CapCut](https://www.capcut.com/resource/how-to-add-captions-to-reels), the built-in route works like this:
 
 1. Create a new Reel and add your video.
 2. Tap **Next** to reach the editor.
@@ -21,7 +21,7 @@ According to guides from [Kapwing](https://kapwing.com/resources/instagram-reels
 
 The important limit: the guides say you can edit the generated captions **before** publishing, but not after the Reel is live. So proofread first.
 
-Menu names and positions change over time, and some guides describe the feature slightly differently, so follow the labels you actually see in your app. Language support has also changed since launch. [TechCrunch reported in 2022](https://techcrunch.com/2022/03/01/instagram-is-rolling-out-auto-generated-captions-for-videos/amp/) that auto-captions launched in 17 languages, but we could not confirm the current list, so check the app.
+Menu names and positions change over time, and some guides describe the feature slightly differently, so follow the labels you actually see in your app. Language support has also changed since launch. [TechCrunch reported in 2022](https://techcrunch.com/2022/03/01/instagram-is-rolling-out-auto-generated-captions-for-videos/) that auto-captions launched in 17 languages, but we could not confirm the current list, so check the app.
 
 ## YouTube Shorts: captions arrive after you publish
 
