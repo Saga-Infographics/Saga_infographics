@@ -2,6 +2,7 @@
 title: How to Turn Off Remix on YouTube Shorts (2026)
 description: Turn off remixing for one YouTube Short in Studio, and see how the 2026 AI remix tools add a separate choice. Steps, limits and what sources disagree on.
 date: 2026-12-06
+updated: 2026-12-16
 tags: YouTube Shorts, YouTube Studio, remix, AI video, creator rights, short-form video
 ---
 
@@ -35,6 +36,10 @@ Sound remixing stays on unless you are a partner with YouTube Studio Content Man
 Remixing changed in 2026. In March, [YouTube announced Reimagine](https://blog.youtube/news-and-events/reimagine-new-ai-powered-remix-tool-youtube-shorts/). [Press coverage](https://www.newscaststudio.com/2026/03/26/youtube-rolls-out-ai-remix-tool-creator-partnerships-platform/) describes it as turning one frame of a Short into a new eight-second clip made with Google's Veo model, with a link back to the original. In May, [9to5Google reported](https://9to5google.com/2026/05/19/youtube-search-adds-ask-youtube-gemini-omni-for-shorts-remix/) that Gemini Omni remix would let users change other people's videos, and that creators can enable or disable it for their own uploads.
 
 The trade-off matters. Several outlets report that opting out of the AI tools also removes eligibility for standard remix options. [Digiday's coverage](https://digiday.com/marketing/youtubes-ai-remix-push-exposes-a-looming-reckoning-for-the-creator-economy/) says the opt-out appears to need a toggle on each Short. We did not find a YouTube statement that confirms the link between AI opt-out and standard remix eligibility. Treat it as press reporting until YouTube says otherwise.
+
+## How do you turn off remix on YouTube Shorts?
+
+Open the Short in YouTube Studio, choose Show more, find Shorts remixing, choose the option that turns remixing off, then click Save. Audio remixing is a separate setting, and only YouTube Studio Content Manager partners can opt out of it.
 
 ## What the sources do not settle
 

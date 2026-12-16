@@ -2,6 +2,7 @@
 title: How Many Hashtags Can You Use on Instagram Reels in 2026?
 description: Instagram reportedly capped hashtags at five per post in December 2025. Sources still disagree, and some guides say 30. Here is how to check it yourself.
 date: 2026-11-21
+updated: 2026-12-16
 tags: Instagram Reels, hashtags, Instagram, social media strategy, short-form video
 ---
 
@@ -46,6 +47,10 @@ Guides disagree on whether hashtags still feed discovery, and we found no Instag
 Whatever the limit, the tags you use matter more than the count. [ManyChat's guide](https://manychat.com/blog/instagram-hashtags/) suggests cutting any tag you cannot explain for that specific post. [SocialPilot](https://www.socialpilot.co/?p=727877) suggests roughly two broad tags and three niche tags within a five-tag set, which is a reasonable starting point if you cannot find a rule you trust.
 
 Here is a simple example. Say your Reel is a 30-second beginner dance tutorial. A long list might include #Reels, #Viral, #Dance, #Fyp and #Trending, plus several more. Those are broad and do not describe the video. A five-tag set that fits the Reel could be #DanceTutorial, #BeginnerDance, #LearnToDance, #DanceReels and #Choreography. Each one says something specific about what viewers will see. Use the set on a few posts and compare the results in your own insights before you settle on a list.
+
+## How many hashtags should I use on Instagram Reels?
+
+Plan for up to five specific hashtags, which matches the cap reported since December 2025. One guide suggests two broad tags and three niche tags within that set.
 
 ## What to do now
 
