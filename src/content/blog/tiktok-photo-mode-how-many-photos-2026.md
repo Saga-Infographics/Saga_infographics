@@ -2,7 +2,7 @@
 title: TikTok Photo Mode in 2026: How Many Photos Can You Post?
 description: TikTok Photo Mode posts allow up to 35 photos, but sources disagree on the minimum and caption limit. What is confirmed, what is not, and how to test.
 date: 2026-11-29
-updated: 2026-12-16
+updated: 2026-12-19
 tags: TikTok, TikTok Photo Mode, carousels, short-form video, social media strategy, content creation
 ---
 
@@ -56,4 +56,4 @@ A single TikTok in Photo Mode can hold up to 35 photos. Some editing templates n
 
 ## Where this fits
 
-Saga's work is short-form video editing for YouTube Shorts, Instagram Reels and TikTok. If a carousel idea works better as a video, [our TikTok video editing service](/services/tiktok-videos) can turn it into one. If you want help planning which format to test first, [contact Saga](/contact) and we can talk it through.
+Saga's work is short-form video editing for YouTube Shorts, Instagram Reels and TikTok. If you are about to post the same clip as a carousel and a video, read [how to repost one video to Shorts, Reels and TikTok without duplicating it](/blog/repost-same-video-shorts-reels-tiktok-2026) first. If a carousel idea works better as a video, [our TikTok video editing service](/services/tiktok-videos) can turn it into one. If you want help planning which format to test first, [contact Saga](/contact) and we can talk it through.
