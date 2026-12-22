@@ -1,6 +1,6 @@
 ---
-title: How to Turn Off Remix on YouTube Shorts (2026)
-description: Turn off remixing for one YouTube Short in Studio, and see how the 2026 AI remix tools add a separate choice. Steps, limits and what sources disagree on.
+title: How to Turn Off Remix on YouTube Shorts (Steps, 2026)
+description: Turn off remixing for one Short in YouTube Studio, plus bulk edits and new uploads. Audio remix and the 2026 AI remix tools are separate settings.
 date: 2026-12-06
 updated: 2026-12-16
 tags: YouTube Shorts, YouTube Studio, remix, AI video, creator rights, short-form video

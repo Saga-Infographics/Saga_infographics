@@ -1,6 +1,6 @@
 ---
-title: Can You Use Vercel Hobby for a Client Website? (2026)
-description: Vercel's Hobby plan is for non-commercial use, so paid client sites need Pro. What Netlify and Cloudflare Pages free plans say, and where sources disagree.
+title: Vercel Hobby for Client Websites: Allowed? (2026)
+description: Hobby is for non-commercial use, so paid client sites need Pro. Compare Vercel, Netlify and Cloudflare Pages free-plan terms before you deploy.
 date: 2026-11-24
 updated: 2026-12-16
 tags: Vercel, Netlify, Cloudflare Pages, web hosting, free hosting, client websites, web development

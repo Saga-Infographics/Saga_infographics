@@ -1,6 +1,6 @@
 ---
-title: TikTok Photo Mode in 2026: How Many Photos Can You Post?
-description: TikTok Photo Mode posts allow up to 35 photos, but sources disagree on the minimum and caption limit. What is confirmed, what is not, and how to test.
+title: How Many Photos Can You Post on TikTok? 35 Max (2026)
+description: TikTok photo posts allow up to 35 photos. Minimum photos and caption limit are disputed; see what is confirmed, how to post a carousel, and how to test.
 date: 2026-11-29
 updated: 2026-12-19
 tags: TikTok, TikTok Photo Mode, carousels, short-form video, social media strategy, content creation

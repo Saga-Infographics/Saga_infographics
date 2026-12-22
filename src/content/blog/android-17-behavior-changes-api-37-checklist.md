@@ -1,6 +1,6 @@
 ---
-title: Android 17 Behavior Changes: What to Check Before API 37
-description: Android 17 was released on 16 June 2026. Some changes hit every app; others apply only at API 37. Sort them, then test before you change targetSdk.
+title: Android 17 Behavior Changes: API 37 Developer Checklist
+description: Android 17 changes: which hit every app and which apply only at API 37. A step-by-step checklist to test before you raise targetSdk.
 date: 2026-12-04
 tags: Android 17, Android development, targetSdk, app development, Google Play, developer testing
 ---

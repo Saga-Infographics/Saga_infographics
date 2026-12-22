@@ -1,6 +1,6 @@
 ---
-title: PWA Push Notifications on iPhone in 2026: What Works
-description: PWA push on iPhone works only for web apps added to the Home Screen. What changed in iOS 16.4, 18.4 and 26, and how to test it.
+title: iPhone PWA Push Notifications: What Works in 2026
+description: Push on iPhone works only for web apps added to the Home Screen. What changed in iOS 16.4, 18.4 and 26, why Safari tabs get nothing, and a test plan.
 date: 2026-11-20
 tags: PWA, iOS, push notifications, web apps, web development
 ---

@@ -1,6 +1,6 @@
 ---
-title: YouTube Shorts Custom Thumbnails: How to Add One (2026)
-description: YouTube began rolling out custom Shorts thumbnails in July 2026. Who gets them, how to upload on desktop, image sizes, and the frame fallback.
+title: How to Add a Custom Thumbnail to YouTube Shorts (2026)
+description: Custom Shorts thumbnails began rolling out in July 2026. Check if you have it, upload on desktop, image sizes, and the frame fallback.
 date: 2026-11-13
 tags: YouTube Shorts, custom thumbnails, YouTube Studio, short-form video, video editing
 ---

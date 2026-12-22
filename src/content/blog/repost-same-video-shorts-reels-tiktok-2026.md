@@ -1,6 +1,6 @@
 ---
-title: Repost the Same Video to Shorts, Reels and TikTok in 2026
-description: Reposting one video to Shorts, Reels and TikTok can lower reach when it adds nothing new. Here is what each platform's rules say and how to change your edit.
+title: Can You Repost the Same Video on Shorts, Reels, TikTok?
+description: Reposting one video everywhere can lower reach if it adds nothing new. Each platform's rules, and how to adapt one shoot for all three.
 date: 2026-11-18
 tags: YouTube Shorts, Instagram Reels, TikTok, repurposing content, original content, short-form video
 ---
