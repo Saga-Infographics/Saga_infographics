@@ -20,6 +20,7 @@
     '@type': 'ProfessionalService',
     '@id': `${SITE}/#organization`,
     name: 'Saga Infographics',
+    legalName: 'Saga Infographics Pvt. Ltd.',
     url: SITE,
     logo: `${SITE}/logo.png`,
     image: `${SITE}/logo.png`,
@@ -38,6 +39,7 @@
     telephone: '+977 980-5677536',
     address: {
       '@type': 'PostalAddress',
+      streetAddress: 'Ward No. 10, Thapagaun',
       addressLocality: 'Kathmandu',
       addressCountry: 'NP'
     },

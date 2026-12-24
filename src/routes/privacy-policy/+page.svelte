@@ -1,5 +1,5 @@
 <script lang="ts">
-  const lastUpdated = 'September 7, 2026';
+  const lastUpdated = 'December 24, 2026';
 </script>
 
 <svelte:head>
@@ -39,11 +39,11 @@
         Site you agree to the practices described here.
       </p>
       <p>
-        This policy covers the Saga Infographics marketing website only. Our separate products —
-        <a href="https://smm.saga.com.np" target="_blank" rel="noopener noreferrer">SMM Panel</a>
-        and
-        FMS
-        — are governed by their own privacy policies.
+        This policy covers the Saga Infographics marketing website. Our social media management
+        software, <a href="https://smm.saga.com.np">Saga OS</a>, including data from connected
+        accounts such as LinkedIn, is covered by the
+        <a href="https://smm.saga.com.np/privacy">Saga OS Privacy Policy</a>. Our FMS product has
+        its own privacy policy.
       </p>
 
       <h2>1. Information we collect</h2>
@@ -181,15 +181,10 @@
       <h2>11. Contact</h2>
       <p>
         Questions or requests: <a href="mailto:info@saga.com.np">info@saga.com.np</a>.<br />
-        Data controller: <strong>Saga Infographics Pvt. Ltd.</strong>, Kathmandu, Nepal.
+        Data controller: <strong>Saga Infographics Pvt. Ltd.</strong> (Company Registration No. 327527/080/081),
+        Ward No. 10, Thapagaun, Kathmandu, Nepal.
       </p>
       <p>See also our <a href="/terms">Terms &amp; Conditions</a>.</p>
-
-      <p class="text-xs text-neutral-400 border-t border-neutral-200 pt-4 mt-8">
-        This document is a starting template adapted to how the Site works today. Review it with
-        qualified legal counsel and fill in the remaining bracketed detail (registered address)
-        before relying on it in production.
-      </p>
     </article>
   </div>
 </div>

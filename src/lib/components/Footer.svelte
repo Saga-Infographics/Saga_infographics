@@ -241,7 +241,7 @@
                 <div class="space-y-2 text-xs text-neutral-400 leading-relaxed">
                     <p class="flex items-start gap-2">
                         <MapPin class="w-4 h-4 text-saga shrink-0 mt-0.5" />
-                        Kathmandu, Nepal (saga.com.np)
+                        Ward No. 10, Thapagaun, Kathmandu, Nepal
                     </p>
                     <p class="flex items-center gap-2">
                         <Mail class="w-4 h-4 text-saga shrink-0" />
@@ -260,10 +260,15 @@
             class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 gap-4"
         >
             <p>
-                © {year} Saga Infographics — Creative & Digital Agency
-                (saga.com.np). All Rights Reserved.
+                © {year} Saga Infographics Pvt. Ltd. — Creative & Digital Agency
+                (saga.com.np). Reg. No. 327527/080/081. All Rights Reserved.
             </p>
             <div class="flex items-center gap-6">
+                <a
+                    href="https://smm.saga.com.np"
+                    class="hover:text-neutral-300 transition-colors"
+                    >Saga OS</a
+                >
                 <a
                     href="/privacy-policy"
                     class="hover:text-neutral-300 transition-colors"

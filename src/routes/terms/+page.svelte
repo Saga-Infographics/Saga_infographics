@@ -1,5 +1,5 @@
 <script lang="ts">
-  const lastUpdated = 'September 7, 2026';
+  const lastUpdated = 'December 24, 2026';
 </script>
 
 <svelte:head>
@@ -35,7 +35,8 @@
       <p>
         These Terms &amp; Conditions (“Terms”) govern your access to and use of the
         <strong>saga.com.np</strong> website (the “Site”), operated by
-        <strong>Saga Infographics Pvt. Ltd.</strong> (“Saga Infographics”, “we”, “us”). By using the Site,
+        <strong>Saga Infographics Pvt. Ltd.</strong> (“Saga Infographics”, “we”, “us”), a private limited
+        company registered in Nepal (Registration No. 327527/080/081), Ward No. 10, Thapagaun, Kathmandu, Nepal. By using the Site,
         you agree to these Terms. If you do not agree, please do not use the Site.
       </p>
 
@@ -44,7 +45,8 @@
         The Site is an informational and marketing website for Saga Infographics, a digital &amp;
         creative agency based in Kathmandu, Nepal. It lets you browse our services and pricing, use
         an estimate calculator, and submit an inquiry to start a conversation. Features and content
-        may change, be added, or be removed over time.
+        may change, be added, or be removed over time. We also build and operate
+        <a href="https://smm.saga.com.np">Saga OS</a>, a social media management application.
       </p>
 
       <h2>2. Using the Site</h2>
@@ -135,12 +137,6 @@
         Questions about these Terms: <a href="mailto:info@saga.com.np">info@saga.com.np</a>.
       </p>
       <p>See also our <a href="/privacy-policy">Privacy Policy</a>.</p>
-
-      <p class="text-xs text-neutral-400 border-t border-neutral-200 pt-4 mt-8">
-        This document is a starting template adapted to how the Site works today. Review it with
-        qualified legal counsel and fill in the remaining bracketed detail (registered address)
-        before relying on it in production.
-      </p>
     </article>
   </div>
 </div>
