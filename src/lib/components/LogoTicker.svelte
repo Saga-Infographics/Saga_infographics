@@ -17,7 +17,7 @@
 <section class="py-8 bg-canvas border-y border-neutral-200/60 overflow-hidden relative">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-4">
     <p class="text-center text-xs font-semibold uppercase tracking-widest text-neutral-400">
-      Trusted by 500+ creators, agency founders & scale-up brands
+      Trusted by 100+ creators, agency founders & scale-up brands
     </p>
   </div>
 
