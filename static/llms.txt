@@ -1,0 +1,19 @@
+# Saga Infographics
+
+> Saga Infographics Pvt. Ltd. is a creative and digital agency in Kathmandu, Nepal. It edits short-form video (YouTube Shorts, Instagram Reels, TikTok), produces motion graphics and builds React and Next.js websites.
+
+Contact: info@saga.com.np, +977 980-5677536, Ward No. 10, Thapagaun, Kathmandu, Nepal.
+
+## Services
+- [YouTube Shorts editing](https://saga.com.np/services/youtube-shorts)
+- [Instagram Reels](https://saga.com.np/services/instagram-reels)
+- [TikTok videos](https://saga.com.np/services/tiktok-videos)
+- [Video edits and content creation](https://saga.com.np/services/video-edits)
+- [2D/3D motion graphics](https://saga.com.np/services/motion-graphics)
+- [Web development](https://saga.com.np/services/web-development)
+
+## Company
+- [About](https://saga.com.np/about)
+- [Pricing](https://saga.com.np/pricing)
+- [Blog](https://saga.com.np/blog)
+- [Contact](https://saga.com.np/contact)

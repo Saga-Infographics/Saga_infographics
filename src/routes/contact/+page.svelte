@@ -102,7 +102,7 @@
               </div>
               <div>
                 <h3 class="font-bold text-ink">Phone & WhatsApp</h3>
-                <p class="text-neutral-500 text-xs">+977 (01) 400-SAGA</p>
+                <p class="text-neutral-500 text-xs">+977 980-5677536</p>
               </div>
             </div>
           </div>

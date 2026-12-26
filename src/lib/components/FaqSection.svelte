@@ -4,7 +4,22 @@
   import * as Accordion from '#lib/components/ui/accordion';
 
   let value = $state<string>('f1');
+
+  const faqJsonLd = `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer }
+    }))
+  }).replace(/</g, '\\u003c')}<\/script>`;
 </script>
+
+<svelte:head>
+  <!-- eslint-disable-next-line svelte/no-at-html-tags -->
+  {@html faqJsonLd}
+</svelte:head>
 
 <section class="py-20 bg-canvas border-t border-neutral-200/60">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

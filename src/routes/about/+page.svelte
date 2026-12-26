@@ -63,7 +63,7 @@
         </p>
         <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
           Today, our remote-first team supports founders, creators, and agencies across the US,
-          Europe, Asia, and Australia, delivering over 500+ videos and web projects every month.
+          Europe, Asia, and Australia, with 100+ videos and apps delivered.
         </p>
 
         <div class="pt-2 flex flex-wrap gap-3">
